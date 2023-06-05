@@ -1,0 +1,23 @@
+##  elfinject 원리
+### **전체 과정**
+
+![image](https://github.com/gbdngb12/codeinject/assets/104804087/9d0df193-742a-4487-968c-2036b1574e6b)
+
+### **1. 코드를 파일끝에 삽입한다.**
+
+<img src="https://github.com/gbdngb12/codeinject/assets/104804087/ec37d11a-3322-46e5-a7e4-b3808013da52" height="80%" width="80%">
+
+### **2. Section Header를 덮어쓴다.**
+
+<img src="https://github.com/gbdngb12/codeinject/assets/104804087/a9835585-a9b2-49b7-874f-e374766ea402" height="80%" width="80%">
+
+또한, 중요한 과정으로 **모든 실행 가능한 섹션의 가상 메모리 주소를 확인**하며 덮어쓴 섹션을 **정렬**하고 이름도 같이 수정한다.
+
+
+### **3. Program Header의 정보를 추가한다.**
+
+<img src="https://github.com/gbdngb12/codeinject/assets/104804087/d269f94c-7b67-4b8e-a923-2458197be370" height="80%" width="80%">
+
+### **4. EntryPoint를 수정한다.**
+
+<img src="https://github.com/gbdngb12/codeinject/assets/104804087/aa2d92bc-1925-4ccc-95f5-8bca6170eb12" height="80%" width="80%">
