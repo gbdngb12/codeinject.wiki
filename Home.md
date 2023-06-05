@@ -2,7 +2,7 @@
 peinject와 elfinject로 구성되어있습니다.
 
 ## peinject 원리
-**전체 과정**
+### **전체 과정**
 <img src="https://github.com/gbdngb12/codeinject/assets/104804087/63cbe89d-6a34-4a3f-8845-748cf5259b06">
 
 ### **1. 코드를 파일끝에 삽입한다.**
