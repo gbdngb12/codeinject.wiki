@@ -46,8 +46,3 @@ peinject와 elfinject로 구성되어있습니다.
 ### **4. EntryPoint를 수정한다.**
 
 <img src="https://github.com/gbdngb12/codeinject/assets/104804087/aa2d92bc-1925-4ccc-95f5-8bca6170eb12" height="50%" width="50%">
-
-
-## 섹션 3
-
-본문 내용을 여기에 작성합니다.
